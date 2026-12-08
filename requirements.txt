@@ -1,0 +1,15 @@
+streamlit
+pandas
+numpy
+plotly
+torch
+scikit-learn
+drain3
+matplotlib
+streamlit>=1.32
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+torch>=2.1
+joblib>=1.3
+plotly>=5.18
